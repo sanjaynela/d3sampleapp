@@ -148,6 +148,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Inspired by**: "Stop Copy-Pasting Chart Libraries: How I Finally Tackled D3.js (and Survived)" - Medium Article
+**Inspired by**: "Stop Copy-Pasting Chart Libraries: How I Finally Tackled D3.js" - Medium Article
 
 **Built with**: React 18, D3.js v7, and lots of coffee ☕
