@@ -1,6 +1,6 @@
 # D3.js Sample App
 
-A React application demonstrating three fundamental D3.js chart types: bar chart, line chart, and scatter plot. This project accompanies the Medium article "Stop Copy-Pasting Chart Libraries: How I Finally Tackled D3.js (and Survived)".
+A React application demonstrating three fundamental D3.js chart types: bar chart, line chart, and scatter plot. This project accompanies the Medium article "Stop Copy-Pasting Chart Libraries: How I Finally Tackled D3.js".
 
 ## 🚀 Quick Start
 
